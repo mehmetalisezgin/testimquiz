@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="exploded-war" name="TestimXQuiz">
+    <output-path>$PROJECT_DIR$/out/artifacts/TestimXQuiz</output-path>
+    <root id="root">
+      <element id="module-output" name="TestimXQuiz" />
+    </root>
+  </artifact>
+</component>

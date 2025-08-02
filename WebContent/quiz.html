@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz - TestimX Quiz</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #000; color: #fff; padding: 20px; }
+    form { background: #f16b22; padding: 20px; border-radius: 8px; }
+    h2 { margin-top: 0; }
+    label { display: block; margin: 8px 0; }
+    button { background: #000; color: #f16b22; padding: 10px; border: none; border-radius: 4px; cursor: pointer; margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <h1>TestimX Quiz</h1>
+  <!-- This static version displays a sample question. In the real application the QuizServlet dynamically generates questions. -->
+  <form method="post" action="quiz">
+    <h2>Sample Question: What is 2 + 2?</h2>
+    <label><input type="radio" name="answer" value="0" required> 3</label>
+    <label><input type="radio" name="answer" value="1"> 4</label>
+    <label><input type="radio" name="answer" value="2"> 5</label>
+    <label><input type="radio" name="answer" value="3"> 6</label>
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>

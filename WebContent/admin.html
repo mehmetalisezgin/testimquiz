@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Panel - TestimX Quiz</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #000; color: #fff; padding: 20px; }
+    table { width: 100%; border-collapse: collapse; margin-bottom: 20px; }
+    th, td { border: 1px solid #fff; padding: 8px; text-align: left; }
+    form { background: #f16b22; padding: 20px; border-radius: 8px; margin-bottom: 20px; }
+    input[type=text], input[type=number] { width: 100%; padding: 6px; margin: 4px 0; border: none; border-radius: 4px; }
+    button { background: #000; color: #f16b22; padding: 8px 12px; border: none; border-radius: 4px; cursor: pointer; margin-top: 8px; }
+    h2 { margin-top: 0; }
+  </style>
+</head>
+<body>
+  <h1>Admin Panel - Manage Questions (Static Demo)</h1>
+  <p>This static page demonstrates the structure of the admin panel. In the real application the AdminServlet generates this page dynamically.</p>
+  <h2>Add New Question</h2>
+  <form method="post" action="admin">
+    <label>Prompt:</label><input type="text" name="prompt" required />
+    <label>Option 1:</label><input type="text" name="opt0" required />
+    <label>Option 2:</label><input type="text" name="opt1" required />
+    <label>Option 3:</label><input type="text" name="opt2" required />
+    <label>Option 4:</label><input type="text" name="opt3" required />
+    <label>Correct Option Index (0-3):</label><input type="number" name="correct" min="0" max="3" required />
+    <button type="submit">Add Question</button>
+  </form>
+  <h2>Existing Questions</h2>
+  <table>
+    <tr><th>#</th><th>Prompt</th><th>Options</th><th>Correct</th></tr>
+    <tr><td>1</td><td>What is 2 + 2?</td><td>3, 4, 5, 6</td><td>1</td></tr>
+    <tr><td>2</td><td>Capital of France?</td><td>Paris, London, Berlin, Madrid</td><td>0</td></tr>
+  </table>
+</body>
+</html>
